@@ -34,3 +34,8 @@ function dividir() {
 
   mostrarResultado(numero1 / numero2)
 }
+function limpar() {
+  document.getElementById('numero1').value = ''
+  document.getElementById('numero2').value = ''
+  mostrarResultado(0)
+}
